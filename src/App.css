@@ -1,0 +1,115 @@
+.App {
+  font-family: Arial, sans-serif;
+  width: 100vw;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+main {
+  max-width: 768px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.add-todo {
+  display: flex;
+  margin: 20px 0;
+}
+
+.add-todo input {
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 4px 0 0 4px;
+}
+
+.add-todo button {
+  padding: 10px 15px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 0 4px 4px 0;
+  cursor: pointer;
+  width: 100px;
+}
+
+.add-todo button:hover {
+  background-color: #45a049;
+  transition: background-color 0.3s ease;
+}
+
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item,
+.edit-todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px dotted #333;
+  padding: 0 5px;
+}
+
+.edit-todo-item input {
+  padding: 10px;
+  margin: 5px;
+  flex: 1;
+  max-width: 70%;
+}
+
+.todo-text {
+  max-width: 70%;
+  overflow-wrap: break-word;
+}
+
+.todo-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.todo-buttons button {
+  padding: 5px 10px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.todo-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.todo-buttons button svg {
+  width: 15px;
+  height: 15px;
+  color: white;
+}
+
+.complete-btn {
+  background-color: green;
+}
+
+.edit-btn,
+.save-btn {
+  background-color: #333;
+}
+
+.delete-btn {
+  background-color: rgb(232, 75, 75);
+}
+
+.todo-complete {
+  text-decoration: line-through;
+}
